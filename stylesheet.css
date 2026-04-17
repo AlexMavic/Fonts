@@ -1,0 +1,170 @@
+
+/* ===== Mont Thin ===== */
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-Thin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-ThinItalic.woff2') format('woff2');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ===== Mont ExtraLight ===== */
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-ExtraLight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-ExtraLightItalic.woff2') format('woff2');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ===== Mont Light ===== */
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-LightItalic.woff2') format('woff2');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ===== Mont Regular ===== */
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-RegularItalic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ===== Mont Book ===== */
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-Book.woff2') format('woff2');
+  font-weight: 450;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-BookItalic.woff2') format('woff2');
+  font-weight: 450;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ===== Mont SemiBold ===== */
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-SemiBoldItalic.woff2') format('woff2');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ===== Mont Bold ===== */
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ===== Mont Heavy ===== */
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-Heavy.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-HeavyItalic.woff2') format('woff2');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ===== Mont Black ===== */
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-BlackItalic.woff2') format('woff2');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ===== Mont Hairline ===== */
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-Hairline.woff2') format('woff2');
+  font-weight: 50;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mont';
+  src: url('/Fonts/Mont-HairlineItalic.woff2') format('woff2');
+  font-weight: 50;
+  font-style: italic;
+  font-display: swap;
+}
